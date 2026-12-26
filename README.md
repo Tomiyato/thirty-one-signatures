@@ -8,7 +8,7 @@ An exchange semester can take seven sheets of paper, eighteen offices and 31 sig
 
 ## Try it
 
-Press **Try the example**. You will meet an invented student on day 12. No account is needed, and nothing you change in the example is saved or sent.
+Open **[thirty-one-signatures.amplify.app](https://thirty-one-signatures.amplify.app)** and press **Try the example**. You will meet an invented student on day 12. No account is needed, and nothing you change in the example is saved or sent.
 
 ## What it does
 
