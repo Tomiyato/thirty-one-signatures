@@ -1,0 +1,20 @@
+{
+  "name": "thirty-one-signatures",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  "backend": {
+    "auth": {
+      "appName": "thirty-one-signatures",
+      "emailAndPassword": {
+        "enabled": false
+      }
+    }
+  }
+}
