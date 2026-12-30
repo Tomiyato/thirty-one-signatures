@@ -67,6 +67,6 @@ To describe another procedure, start with `src/data/route.ts`. If you add a new 
 
 ## How it was built
 
-React and Vite on AWS Amplify, with its managed Postgres database. It was built with Claude Code and the `aws-amplify` skill from the AWS Agent Toolkit, for the AWS Amplify your Ideas Competition.
+React and Vite on AWS Amplify, with its managed Postgres database. It was built with Claude Code and the `aws-amplify` skill from the AWS Agent Toolkit, for the AWS Amplify your Ideas Competition. [How the skill was installed and used](docs/amplify-skill.md) has the terminal output and the places in the code.
 
 MIT licence. The Golos Text font is under the SIL Open Font License.

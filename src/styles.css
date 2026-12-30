@@ -117,3 +117,10 @@ input[type=checkbox],input[type=radio]{width:20px;height:20px;margin:2px 0 0;acc
 }
 @media(max-width:480px){.credits{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* Text in index.html for when the app cannot start. The delay keeps it from flashing first; index.html removes it when JavaScript is off. */
+.about{animation:about .01s 3s backwards!important}
+@keyframes about{from,to{visibility:hidden}}
+.about p,.about ul{max-width:66ch;margin-top:12px}
+.about ul{list-style:disc;padding-left:22px}
+.about h2{font-size:20px;margin-top:28px}
+.about a{color:var(--pen)}

@@ -6,9 +6,34 @@
   <title>31 Signatures</title>
   <meta name="description" content="Check your exchange paperwork before you queue, and collect every signature in the fewest visits.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d3fc4'/%3E%3Cpath d='M5 21c4-14 7-14 5-3s5-9 7-5-1 8 3 5 4-3 7-3' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <noscript><style>html .about{animation:none!important}</style></noscript>
 </head>
 <body>
-  <div id="root"></div>
+  <!-- Shown when JavaScript is off, or if the app has not started after 3 seconds. React replaces it. -->
+  <div id="root">
+    <main class="wrap about">
+      <h1 class="h1">31 signatures. One paper took a month.</h1>
+      <p>Going on an exchange semester can mean seven sheets of paper and eighteen offices. Find mistakes before an office does, and carry the right sheets to each door once.</p>
+      <noscript><p><strong>31 Signatures is an interactive app. Turn on JavaScript to use it.</strong></p></noscript>
+      <h2>What the app does</h2>
+      <ul>
+        <li>Check packet: compares dates, credits and courses across the sheets and names each contradiction.</li>
+        <li>Collect signatures: groups 31 signature lines by the 18 people and offices who give them, shows who to visit now and which sheets to bring, and says when it is better to wait.</li>
+        <li>Stuck papers: counts the days and writes a polite reminder to copy.</li>
+        <li>Shared return reasons: shows why other students were sent back from the same office.</li>
+        <li>Summary: shows where the time went, by office, with no names.</li>
+      </ul>
+      <h2>Try it</h2>
+      <p>Press “Try the example” to meet an invented student on day 12, stuck on one paper. No account is needed. The app is in English, Kazakh and Russian.</p>
+      <h2>Privacy</h2>
+      <p>What you enter stays in this browser. A return report holds three fixed codes: office, sheet and reason.</p>
+      <h2>About</h2>
+      <p>The route comes from one real master’s exchange packet at a university in Kazakhstan. Your offices may differ.</p>
+      <p>Built with React and the managed Postgres database of AWS Amplify, using the aws-amplify skill from the AWS Agent Toolkit.</p>
+      <p><a href="https://github.com/Tomiyato/thirty-one-signatures">Source code</a></p>
+      <p><a href="https://youtu.be/U-qExRU_lPU">Demo video</a></p>
+    </main>
+  </div>
   <script type="module" src="/src/main.tsx"></script>
 </body>
 </html>

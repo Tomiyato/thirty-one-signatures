@@ -105,3 +105,10 @@ describe('packet check', () => {
       .toEqual(['order', 'credits'])
   })
 })
+
+describe('page without JavaScript', () => {
+  it('says the same as the app', () => {
+    const html = readFileSync('index.html', 'utf8')
+    for (const text of [DICT.en.title, DICT.en.lead, DICT.en.origin, DICT.en.privacy, DICT.en.demo]) expect(html).toContain(text)
+  })
+})
